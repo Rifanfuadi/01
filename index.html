@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Website profil MI Ma'arif Gandrungmanis, Kecamatan Gandrungmangu, Kabupaten Cilacap, Jawa Tengah.">
+<link rel="icon" href="data:,">
+<title>MI Ma'arif Gandrungmanis — Tumbuh Berakhlak, Cerdas, Percaya Diri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green-950:#0b3524; --green-900:#0e4a30; --green-700:#146c43; --green-600:#1a8552;
+  --green-100:#e3f2e7; --green-50:#f2f8f3;
+  --gold:#e9a820; --gold-soft:#fdf3d7;
+  --ink:#17251d; --muted:#5a6b60; --bg:#ffffff; --surface:#ffffff; --line:#e2eae3;
+  --radius:20px; --shadow:0 18px 40px -18px rgba(11,53,36,.28);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#eef5ef; --muted:#a9bcae; --bg:#0c1a12; --surface:#12241a; --line:#223a2b;
+    --green-50:#0f2117; --green-100:#173324; --gold-soft:#2c2410; --shadow:0 18px 40px -18px rgba(0,0,0,.6); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);
+  line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{scroll-margin-top:92px}
+h1,h2,h3{line-height:1.18;margin:0;letter-spacing:-.01em}
+p{margin:0}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px;min-width:0}
+.brand-mark{flex:0 0 auto;width:46px;height:46px;border-radius:14px;background:linear-gradient(150deg,var(--green-700),var(--green-950));
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;position:relative}
+.brand-mark::after{content:"";position:absolute;inset:4px;border:1.5px solid rgba(233,168,32,.75);border-radius:10px;pointer-events:none}
+.brand b{display:block;font-size:16.5px;line-height:1.2;white-space:nowrap}
+.brand small{display:block;color:var(--muted);font-size:12px;white-space:nowrap}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
+nav.main a{text-decoration:none;font-weight:600;font-size:14.5px;padding:10px 12px;border-radius:10px;color:var(--ink)}
+nav.main a:hover{background:var(--green-100)}
+nav.main a.cta{background:var(--gold);color:#2a1d02;margin-left:8px;padding:11px 18px;border-radius:999px}
+nav.main a.cta:hover{background:#f4b93c}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);background:var(--surface);
+  border-radius:12px;cursor:pointer;place-items:center}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:2.5px auto;border-radius:2px;transition:.25s}
+@media (max-width:900px){
+  .burger{display:grid}
+  nav.main{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;
+    background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px 16px;display:none;box-shadow:var(--shadow)}
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 10px}
+  nav.main a.cta{margin:8px 0 0;text-align:center}
+  .brand b{font-size:15px}.brand small{font-size:11px}
+}
+
+/* ---------- Hero ---------- */
+.hero{background:radial-gradient(900px 500px at 85% -10%,#1d7a4c 0%,transparent 55%),
+  linear-gradient(160deg,var(--green-950) 0%,var(--green-900) 60%,#0d5a39 100%);color:#fff;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;opacity:.10;
+  background-image:radial-gradient(circle at 1px 1px,#fff 1.4px,transparent 0);background-size:34px 34px;pointer-events:none}
+.hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:64px 0 72px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:0 0 auto}
+.hero h1{font-size:clamp(34px,5.2vw,56px);font-weight:800;margin:20px 0 16px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{font-size:clamp(16px,2vw,18.5px);color:#d9eadd;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;
+  padding:14px 24px;border-radius:999px;border:2px solid transparent;cursor:pointer;min-height:48px;font-family:inherit}
+.btn-gold{background:var(--gold);color:#2a1d02}
+.btn-gold:hover{background:#f4b93c}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:10px 14px;font-size:13.5px;font-weight:600}
+.chip svg{flex:0 0 auto}
+.hero-art{background:linear-gradient(180deg,#bfe6f5 0%,#e8f7ee 62%,#cdeeda 100%);border-radius:26px;
+  border:6px solid rgba(255,255,255,.22);box-shadow:var(--shadow);overflow:hidden}
+@media (max-width:900px){
+  .hero-in{grid-template-columns:1fr;gap:34px;padding:44px 0 52px}
+}
+
+/* ---------- Section headings ---------- */
+.sec{padding:76px 0}
+.sec.alt{background:var(--green-50)}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 44px}
+.sec-head .kicker{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--green-600)}
+.sec-head h2{font-size:clamp(27px,4vw,38px);font-weight:800;margin:10px 0 12px}
+.sec-head h2::after{content:"";display:block;width:74px;height:5px;border-radius:3px;background:var(--gold);margin:16px auto 0}
+.sec-head p{color:var(--muted);margin-top:14px}
+
+/* ---------- Sambutan ---------- */
+.sambutan{display:grid;grid-template-columns:300px 1fr;gap:52px;align-items:center}
+.avatar-card{text-align:center}
+.avatar{width:210px;height:260px;margin:0 auto;border-radius:110px 110px 26px 26px;
+  background:linear-gradient(165deg,var(--green-700),var(--green-950));color:#fff;display:grid;place-items:center;
+  font-size:64px;font-weight:800;letter-spacing:.02em;position:relative;box-shadow:var(--shadow)}
+.avatar::after{content:"";position:absolute;inset:10px;border:2px solid rgba(233,168,32,.8);border-radius:100px 100px 18px 18px}
+.avatar-card b{display:block;font-size:18px;margin-top:20px}
+.avatar-card small{color:var(--muted);font-size:14px}
+.salam{font-family:"Amiri",serif;font-size:26px;color:var(--green-700);margin-bottom:6px}
+@media (prefers-color-scheme:dark){.salam{color:#7fd6a4}}
+.sambutan h2{font-size:clamp(26px,3.6vw,36px);font-weight:800;margin-bottom:18px}
+.sambutan h2::after{content:"";display:block;width:74px;height:5px;border-radius:3px;background:var(--gold);margin-top:14px}
+.sambutan .body p{color:var(--muted);margin-bottom:14px;font-size:16.5px}
+.sambutan .body p strong{color:var(--ink)}
+@media (max-width:820px){
+  .sambutan{grid-template-columns:1fr;gap:34px;text-align:center}
+  .sambutan h2::after{margin-inline:auto}
+  .sambutan .body{text-align:left}
+}
+
+/* ---------- Program ---------- */
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:36px}
+.filters button{font-family:inherit;font-weight:700;font-size:14px;padding:11px 20px;min-height:44px;border-radius:999px;
+  border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.prog{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;
+  transition:transform .2s,box-shadow .2s}
+.prog:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.prog .icon{width:52px;height:52px;border-radius:16px;background:var(--green-100);display:grid;place-items:center;margin-bottom:16px}
+.prog h3{font-size:17.5px;font-weight:800;margin-bottom:8px}
+.prog p{color:var(--muted);font-size:14.5px}
+.prog .tag{display:inline-block;margin-top:14px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#8a5d00;background:var(--gold-soft);padding:4px 11px;border-radius:999px}
+@media (prefers-color-scheme:dark){.prog .tag{color:var(--gold)}}
+.prog[hidden]{display:none}
+@media (max-width:900px){.program-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.program-grid{grid-template-columns:1fr}.sec{padding:56px 0}}
+
+/* ---------- Kegiatan & Artikel cards ---------- */
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cards-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 10px 28px -18px rgba(11,53,36,.25)}
+.card .art{height:168px}
+.card .art svg{width:100%;height:100%}
+.card .pad{padding:24px;display:flex;flex-direction:column;flex:1}
+.card .meta{font-size:12.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--green-600);margin-bottom:10px}
+.card h3{font-size:19px;font-weight:800;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px}
+.card .more{display:none;margin-top:10px}
+.card.expanded .more{display:block}
+.card .toggle{margin-top:auto;padding-top:18px}
+.link-btn{font-family:inherit;font-weight:700;font-size:14.5px;color:#8a5d00;background:transparent;
+  border:2px solid var(--gold);border-radius:999px;padding:10px 20px;min-height:44px;cursor:pointer}
+.link-btn:hover{background:var(--gold-soft)}
+@media (prefers-color-scheme:dark){.link-btn{color:var(--gold)}}
+.article .meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.article .badge{background:var(--green-950);color:#fff;padding:4px 12px;border-radius:999px;letter-spacing:.04em}
+.article .author{color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600;font-style:italic}
+@media (max-width:900px){.cards-3{grid-template-columns:1fr}.cards-2{grid-template-columns:1fr}}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:820px;margin:0 auto;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;
+  font-family:inherit;font-size:16px;font-weight:700;color:var(--ink);background:transparent;border:0;
+  padding:20px 24px;min-height:56px;cursor:pointer}
+.faq-q .chev{flex:0 0 auto;transition:transform .25s;color:var(--green-600)}
+.faq-item.open .faq-q{background:var(--gold-soft);color:#7a5200}
+@media (prefers-color-scheme:dark){.faq-item.open .faq-q{color:var(--gold)}}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:4px 24px 22px;color:var(--muted);font-size:15.5px}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- Kontak / footer ---------- */
+footer{background:var(--green-950);color:#dcebe0}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;padding:60px 0 44px}
+footer h3{color:#fff;font-size:17px;font-weight:800;margin-bottom:16px}
+footer p,footer li{font-size:15px;color:#b9d2c0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer a{text-decoration:none;display:inline-block;padding:4px 0}
+footer a:hover{color:var(--gold)}
+.foot-brand{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.foot-brand b{color:#fff;font-size:17px;display:block;line-height:1.25}
+.foot-brand small{color:#9fc3ab;font-size:12.5px}
+.copy{border-top:1px solid rgba(255,255,255,.14);padding:20px 0 26px;text-align:center;font-size:13.5px;color:#9fc3ab}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr;gap:32px;padding:48px 0 36px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.prog,.faq-q .chev{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#beranda" aria-label="MI Ma'arif Gandrungmanis — ke Beranda">
+      <span class="brand-mark" aria-hidden="true">MI</span>
+      <span><b>MI Ma'arif Gandrungmanis</b><small>Madrasah Ibtidaiyah · Gandrungmangu, Cilacap</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#sambutan">Sambutan</a>
+      <a href="#program">Program</a>
+      <a href="#kegiatan">Kegiatan</a>
+      <a href="#artikel">Artikel</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="#faq">Info Pendaftaran</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="beranda">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow"><i></i>Gandrungmanis · Gandrungmangu · Cilacap</span>
+      <h1>Tumbuh Berakhlak, Cerdas, dan <em>Percaya Diri</em></h1>
+      <p class="lead">MI Ma'arif Gandrungmanis mendampingi anak usia madrasah ibtidaiyah belajar ilmu umum dan ilmu agama dalam lingkungan yang hangat, tertib, dan penuh pembiasaan baik setiap hari.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#program">Lihat Program Unggulan</a>
+        <a class="btn btn-ghost" href="#sambutan">Sambutan Kepala Madrasah</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e9a820" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Kelas 1–6</span>
+        <span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e9a820" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>Pembiasaan Islami</span>
+        <span class="chip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e9a820" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Coding &amp; AI</span>
+      </div>
+    </div>
+    <div class="hero-art" role="img" aria-label="Ilustrasi gedung madrasah dengan kubah hijau, anak-anak berangkat sekolah, pepohonan, dan matahari pagi">
+      <svg viewBox="0 0 560 430" aria-hidden="true">
+        <circle cx="478" cy="72" r="34" fill="#f7c948"/>
+        <circle cx="478" cy="72" r="48" fill="#f7c948" opacity=".25"/>
+        <ellipse cx="110" cy="70" rx="58" ry="20" fill="#ffffff" opacity=".9"/>
+        <ellipse cx="330" cy="48" rx="46" ry="16" fill="#ffffff" opacity=".8"/>
+        <!-- trees -->
+        <g><rect x="52" y="300" width="10" height="52" rx="4" fill="#7a4a21"/><circle cx="57" cy="278" r="36" fill="#2e9e5b"/><circle cx="34" cy="296" r="24" fill="#3cb56e"/><circle cx="82" cy="296" r="24" fill="#278a4e"/></g>
+        <g><rect x="498" y="306" width="10" height="46" rx="4" fill="#7a4a21"/><circle cx="503" cy="286" r="32" fill="#2e9e5b"/><circle cx="480" cy="302" r="21" fill="#3cb56e"/></g>
+        <!-- building -->
+        <rect x="140" y="196" width="280" height="156" rx="8" fill="#ffffff"/>
+        <rect x="140" y="196" width="280" height="20" fill="#146c43"/>
+        <path d="M280 96c44 30 62 52 62 84H218c0-32 18-54 62-84z" fill="#146c43"/>
+        <rect x="276" y="66" width="8" height="34" rx="4" fill="#e9a820"/>
+        <circle cx="280" cy="60" r="8" fill="#e9a820"/>
+        <rect x="252" y="180" width="56" height="34" rx="6" fill="#fdf3d7" stroke="#e9a820" stroke-width="3"/>
+        <text x="280" y="203" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="17" fill="#0e4a30">MI</text>
+        <g fill="#bfe6f5" stroke="#146c43" stroke-width="3">
+          <rect x="162" y="234" width="40" height="46" rx="6"/><rect x="216" y="234" width="40" height="46" rx="6"/>
+          <rect x="304" y="234" width="40" height="46" rx="6"/><rect x="358" y="234" width="40" height="46" rx="6"/>
+        </g>
+        <path d="M258 352v-44a22 22 0 0 1 44 0v44z" fill="#0e4a30"/>
+        <circle cx="294" cy="330" r="3.5" fill="#e9a820"/>
+        <rect x="120" y="352" width="320" height="10" rx="5" fill="#146c43"/>
+        <!-- ground -->
+        <path d="M0 362h560v68H0z" fill="#8fd6a4"/>
+        <path d="M238 430l24-68h36l24 68z" fill="#f2e3b8"/>
+        <!-- kids -->
+        <g>
+          <circle cx="196" cy="376" r="11" fill="#f2c79b"/><path d="M185 372a11 11 0 0 1 22 0z" fill="#173324"/>
+          <rect x="186" y="387" width="20" height="26" rx="7" fill="#ffffff"/><rect x="186" y="408" width="20" height="16" rx="4" fill="#c0392b"/>
+          <rect x="172" y="390" width="13" height="20" rx="5" fill="#e9a820"/>
+        </g>
+        <g>
+          <circle cx="356" cy="376" r="11" fill="#f2c79b"/>
+          <path d="M343 388c0-14 6-22 13-22s13 8 13 22l3 10h-32z" fill="#ffffff"/>
+          <rect x="346" y="396" width="20" height="18" rx="6" fill="#ffffff"/><rect x="346" y="410" width="20" height="15" rx="4" fill="#c0392b"/>
+          <rect x="368" y="392" width="13" height="20" rx="5" fill="#146c43"/>
+        </g>
+        <g fill="#e9a820"><circle cx="96" cy="392" r="5"/><circle cx="452" cy="398" r="5"/><circle cx="120" cy="410" r="4"/><circle cx="428" cy="384" r="4"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SAMBUTAN ============ -->
+<section class="sec alt" id="sambutan">
+  <div class="wrap sambutan">
+    <div class="avatar-card">
+      <div class="avatar" role="img" aria-label="Avatar inisial MB untuk Masduki Baehaki">MB</div>
+      <b>Masduki Baehaki, S.Pd.I</b>
+      <small>Kepala Madrasah</small>
+    </div>
+    <div>
+      <p class="salam">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <h2>Sambutan Kepala Madrasah</h2>
+      <div class="body">
+        <p>Assalamu'alaikum warahmatullahi wabarakatuh. Selamat datang di website <strong>MI Ma'arif Gandrungmanis</strong>.</p>
+        <p>Di madrasah ini, kami percaya anak belajar paling baik ketika ia merasa aman, disayangi, dan dibiasakan pada hal-hal baik. Karena itu pembelajaran ilmu umum kami padukan dengan pendidikan agama, pembiasaan ibadah, dan pembentukan akhlak dalam keseharian — dari doa pagi dan Sholat Duha, sampai belajar membaca Al-Qur'an dan mengenal teknologi secara sehat.</p>
+        <p>Semoga laman ini membantu Bapak/Ibu mengenal madrasah kami lebih dekat. Pintu kami selalu terbuka bagi orang tua yang ingin bertanya dan melihat langsung suasana belajar anak-anak di Gandrungmanis.</p>
+        <p>Wassalamu'alaikum warahmatullahi wabarakatuh.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAM ============ -->
+<section class="sec" id="program">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Program &amp; Pembiasaan</span>
+      <h2>Belajar Agama, Ilmu, dan Karakter</h2>
+      <p>Kurikulum madrasah ibtidaiyah dipadukan dengan muatan khas Ma'arif dan pembiasaan harian yang menumbuhkan kemandirian anak.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Saring program">
+      <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+      <button type="button" data-filter="keagamaan" aria-pressed="false">Keagamaan</button>
+      <button type="button" data-filter="pembiasaan" aria-pressed="false">Pembiasaan</button>
+      <button type="button" data-filter="teknologi" aria-pressed="false">Teknologi &amp; Karya</button>
+    </div>
+    <div class="program-grid" id="programGrid">
+      <article class="prog" data-cat="keagamaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-1.5-1.8-4-2.5-8-2.5v15c4 0 6.5.7 8 2.5 1.5-1.8 4-2.5 8-2.5v-15c-4 0-6.5.7-8 2.5z"/><path d="M12 6v15"/></svg></div>
+        <h3>Al-Qur'an Hadis</h3><p>Memahami ayat dan hadis pilihan dengan bahasa yang dekat dengan dunia anak, lalu mempraktikkannya dalam perilaku sehari-hari.</p><span class="tag">Keagamaan</span>
+      </article>
+      <article class="prog" data-cat="keagamaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5 21h14M7 21v-6a5 5 0 0 1 10 0v6"/><circle cx="12" cy="6" r="1.6" fill="#146c43"/></svg></div>
+        <h3>Fiqih</h3><p>Belajar tata cara ibadah — wudu, sholat, puasa, dan zakat — melalui praktik langsung yang dibimbing guru langkah demi langkah.</p><span class="tag">Keagamaan</span>
+      </article>
+      <article class="prog" data-cat="keagamaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21z"/></svg></div>
+        <h3>Akidah Akhlak</h3><p>Menanamkan keimanan dan akhlak mulia: jujur, santun kepada guru dan orang tua, serta sayang kepada sesama teman.</p><span class="tag">Keagamaan</span>
+      </article>
+      <article class="prog" data-cat="keagamaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Sejarah Kebudayaan Islam (SKI)</h3><p>Mengenal kisah Nabi, para sahabat, dan perjalanan Islam di Nusantara sebagai teladan keberanian dan ketekunan.</p><span class="tag">Keagamaan</span>
+      </article>
+      <article class="prog" data-cat="keagamaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2c0 4-2.5 7.5-5 9.5M6 8.5c1.5 3 4.5 6 8 7.5"/><path d="M13 21l4.5-10L22 21M14.8 17h5.4"/></svg></div>
+        <h3>Bahasa Arab</h3><p>Kosakata dan percakapan sederhana yang menyenangkan, menjadi bekal memahami Al-Qur'an dan doa-doa harian.</p><span class="tag">Keagamaan</span>
+      </article>
+      <article class="prog" data-cat="keagamaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L8 20l-5 1 1-5L17 3z"/></svg></div>
+        <h3>Baca Tulis Al-Qur'an (BTQ)</h3><p>Latihan membaca dan menulis huruf hijaiyah secara bertahap, dari mengenal huruf hingga membaca ayat dengan tartil.</p><span class="tag">Keagamaan</span>
+      </article>
+      <article class="prog" data-cat="keagamaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg></div>
+        <h3>Aswaja / Ke-NU-an</h3><p>Muatan khas Ma'arif: mengenal ajaran Ahlussunnah wal Jama'ah dan tradisi Nahdlatul Ulama yang ramah dan moderat.</p><span class="tag">Keagamaan</span>
+      </article>
+      <article class="prog" data-cat="pembiasaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17a5 5 0 0 0 5-5c0-2-1-3.5-2-5-1 1.5-2 2.5-3 3-1-.5-2-1.5-3-3-1 1.5-2 3-2 5a5 5 0 0 0 5 5z"/><path d="M4 21h16"/></svg></div>
+        <h3>Sholat Duha</h3><p>Pembiasaan sholat Duha berjamaah yang melatih kedisiplinan, ketenangan, dan rasa syukur sebelum belajar.</p><span class="tag">Pembiasaan</span>
+      </article>
+      <article class="prog" data-cat="pembiasaan">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V11"/><path d="M12 11C12 7 9 4.5 5 4.5c0 4.5 2.5 6.5 7 6.5zM12 8c0-3.5 2.5-5.5 6-5.5 0 4-2 5.5-6 5.5z"/></svg></div>
+        <h3>Pembiasaan &amp; P5</h3><p>Projek penguatan profil pelajar: gotong royong, peduli lingkungan, dan berkarya bersama teman sekelas.</p><span class="tag">Pembiasaan</span>
+      </article>
+      <article class="prog" data-cat="teknologi">
+        <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#146c43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+        <h3>Coding &amp; AI</h3><p>Pengenalan berpikir komputasional dan kecerdasan buatan secara aman dan sesuai usia, melalui permainan logika dan karya digital sederhana.</p><span class="tag">Teknologi &amp; Karya</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEGIATAN ============ -->
+<section class="sec alt" id="kegiatan">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Kegiatan Madrasah</span>
+      <h2>Hari-Hari Belajar yang Bermakna</h2>
+      <p>Gambaran kegiatan rutin yang menjadi warna keseharian anak-anak di MI Ma'arif Gandrungmanis.</p>
+    </div>
+    <div class="cards-3">
+      <article class="card">
+        <div class="art" aria-hidden="true"><svg viewBox="0 0 400 168" preserveAspectRatio="xMidYMid slice"><rect width="400" height="168" fill="#0e4a30"/><circle cx="330" cy="42" r="26" fill="#f7c948"/><path d="M0 168c60-46 130-58 200-44s140 6 200-30v74z" fill="#146c43"/><path d="M150 118c26-20 42-34 50-52 8 18 24 32 50 52z" fill="#fdf3d7"/><rect x="196" y="52" width="8" height="18" rx="4" fill="#e9a820"/><g fill="#ffffff" opacity=".85"><circle cx="70" cy="46" r="3"/><circle cx="120" cy="30" r="2.4"/><circle cx="262" cy="36" r="2.6"/></g></svg></div>
+        <div class="pad">
+          <p class="meta">Kegiatan Rutin</p>
+          <h3>Pagi Penuh Doa: Duha &amp; Tadarus</h3>
+          <p>Hari belajar diawali dengan doa, Sholat Duha, dan membaca Al-Qur'an bersama. Anak-anak belajar tenang, tertib, dan memulai hari dengan hati yang bersih.</p>
+          <p class="more">Guru mendampingi bacaan anak secara bergiliran dan memberi semangat bagi yang sedang berlatih. Kebiasaan pagi ini juga melatih anak datang tepat waktu dan menyiapkan diri sebelum pelajaran dimulai.</p>
+          <div class="toggle"><button class="link-btn" type="button" aria-expanded="false">Baca Selengkapnya</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art" aria-hidden="true"><svg viewBox="0 0 400 168" preserveAspectRatio="xMidYMid slice"><rect width="400" height="168" fill="#fdf3d7"/><circle cx="86" cy="118" r="44" fill="#f7c948"/><rect x="170" y="52" width="150" height="96" rx="12" fill="#ffffff" stroke="#e9a820" stroke-width="4"/><path d="M192 84h106M192 106h76" stroke="#146c43" stroke-width="7" stroke-linecap="round"/><path d="M300 128l34-34 14 14-34 34-20 6z" fill="#146c43"/><circle cx="352" cy="44" r="14" fill="#2e9e5b"/></svg></div>
+        <div class="pad">
+          <p class="meta">Projek &amp; Karya</p>
+          <h3>Belajar Sambil Berkarya lewat P5</h3>
+          <p>Melalui projek pembiasaan dan P5, anak belajar bekerja sama, merawat lingkungan madrasah, dan mempresentasikan hasil karyanya dengan berani.</p>
+          <p class="more">Setiap projek dirancang sederhana dan dekat dengan kehidupan anak di Gandrungmanis — misalnya kebersihan kelas, tanaman di halaman, dan karya dari bahan yang mudah ditemukan di sekitar rumah.</p>
+          <div class="toggle"><button class="link-btn" type="button" aria-expanded="false">Baca Selengkapnya</button></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="art" aria-hidden="true"><svg viewBox="0 0 400 168" preserveAspectRatio="xMidYMid slice"><rect width="400" height="168" fill="#123c5e"/><rect x="118" y="30" width="164" height="104" rx="12" fill="#ffffff"/><path d="M168 62l-26 20 26 20M232 62l26 20-26 20" fill="none" stroke="#146c43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="142" width="36" height="8" rx="4" fill="#e9a820"/><g fill="#f7c948"><circle cx="64" cy="48" r="4"/><circle cx="338" cy="66" r="4"/><circle cx="316" cy="122" r="3"/></g></svg></div>
+        <div class="pad">
+          <p class="meta">Teknologi</p>
+          <h3>Jelajah Digital yang Sehat</h3>
+          <p>Anak dikenalkan pada coding dan AI sebagai alat berkarya, bukan sekadar hiburan — dengan pendampingan guru dan aturan penggunaan yang jelas.</p>
+          <p class="more">Anak belajar menyusun langkah secara runtut, memecahkan masalah kecil, dan memahami bahwa teknologi harus dipakai dengan sopan, aman, dan bermanfaat bagi orang lain.</p>
+          <div class="toggle"><button class="link-btn" type="button" aria-expanded="false">Baca Selengkapnya</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARTIKEL ============ -->
+<section class="sec" id="artikel">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Artikel Guru</span>
+      <h2>Catatan dari Ruang Kelas</h2>
+      <p>Tulisan ringan dari guru-guru MI Ma'arif Gandrungmanis tentang mendampingi anak belajar dan berakhlak.</p>
+    </div>
+    <div class="cards-2">
+      <article class="card article">
+        <div class="pad">
+          <p class="meta"><span class="badge">Artikel</span><span class="author">Oleh: Tim Guru MI Ma'arif Gandrungmanis</span></p>
+          <h3>Pembiasaan Kecil, Akhlak yang Besar</h3>
+          <p>Anak tidak berubah karena satu nasihat panjang, melainkan karena kebiasaan kecil yang diulang setiap hari: memberi salam, antre dengan sabar, merapikan sepatu, dan mengucapkan terima kasih.</p>
+          <p class="more">Di madrasah, kami menjaga kebiasaan itu dengan contoh dari guru dan pengingat yang lembut. Di rumah, orang tua dapat melanjutkan hal yang sama — misalnya membiasakan anak berdoa sebelum makan dan berpamitan dengan santun. Ketika sekolah dan rumah berjalan seirama, akhlak baik tumbuh tanpa terasa dipaksakan.</p>
+          <div class="toggle"><button class="link-btn" type="button" aria-expanded="false">Baca Artikel</button></div>
+        </div>
+      </article>
+      <article class="card article">
+        <div class="pad">
+          <p class="meta"><span class="badge">Artikel</span><span class="author">Oleh: Tim Guru MI Ma'arif Gandrungmanis</span></p>
+          <h3>Mendampingi Anak Mengenal Teknologi</h3>
+          <p>Gawai dan AI sudah menjadi bagian dari kehidupan anak. Tugas kita bukan menjauhkan mereka sepenuhnya, melainkan mendampingi agar teknologi dipakai untuk belajar dan berkarya.</p>
+          <p class="more">Mulailah dari kesepakatan sederhana: kapan boleh memakai gawai, untuk apa saja, dan kapan harus berhenti. Ajak anak menunjukkan hasil karyanya — gambar, cerita, atau permainan logika yang ia buat — lalu beri apresiasi. Dengan pendampingan seperti ini, anak belajar bahwa teknologi adalah alat, dan manusialah yang harus tetap berakhlak saat menggunakannya.</p>
+          <div class="toggle"><button class="link-btn" type="button" aria-expanded="false">Baca Artikel</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Pendaftaran &amp; Informasi</span>
+      <h2>Pertanyaan yang Sering Diajukan</h2>
+      <p>Jawaban umum seputar pendaftaran peserta didik baru di MI Ma'arif Gandrungmanis.</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">Bagaimana cara mendaftar di MI Ma'arif Gandrungmanis?
+          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Bapak/Ibu dapat datang langsung ke madrasah di Gandrungmanis, Kecamatan Gandrungmangu, Kabupaten Cilacap, untuk mengisi formulir pendaftaran dan berkonsultasi dengan petugas. Jadwal dan tata cara resmi pendaftaran diumumkan oleh madrasah setiap tahun ajaran.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">Dokumen apa saja yang perlu disiapkan?
+          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Umumnya orang tua menyiapkan fotokopi akta kelahiran anak, fotokopi Kartu Keluarga, dan fotokopi KTP orang tua. Bila anak berasal dari RA/TK, ijazah atau surat keterangan dari sekolah asal dapat dilampirkan bila ada. Ketentuan resmi mengikuti pengumuman madrasah pada masa pendaftaran.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">Apa saja program unggulan di madrasah ini?
+          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Selain mata pelajaran umum, anak belajar Al-Qur'an Hadis, Fiqih, Akidah Akhlak, SKI, Bahasa Arab, BTQ, dan Aswaja/Ke-NU-an. Keseharian anak dilengkapi pembiasaan Sholat Duha, kegiatan P5, serta pengenalan Coding &amp; AI yang sesuai usia.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">Kapan pendaftaran peserta didik baru dibuka?
+          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Waktu pendaftaran mengikuti kalender pendidikan dan diumumkan secara resmi oleh madrasah menjelang tahun ajaran baru. Bapak/Ibu dipersilakan datang atau bertanya langsung ke madrasah untuk memperoleh informasi terbaru.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">Bolehkah orang tua melihat suasana madrasah terlebih dahulu?
+          <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Tentu boleh. Kami menyambut Bapak/Ibu yang ingin berkunjung, melihat ruang kelas, dan berbincang dengan guru pada jam layanan madrasah. Silakan datang langsung ke alamat madrasah di Gandrungmanis.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER / KONTAK ============ -->
+<footer id="kontak">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" aria-hidden="true">MI</span>
+          <span><b>MI Ma'arif Gandrungmanis</b><small>Tumbuh Berakhlak, Cerdas, Percaya Diri</small></span>
+        </div>
+        <p>Madrasah Ibtidaiyah di bawah naungan Ma'arif yang mendidik anak dengan ilmu, iman, dan akhlak mulia.</p>
+      </div>
+      <div>
+        <h3>Jelajahi</h3>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#sambutan">Sambutan Kepala Madrasah</a></li>
+          <li><a href="#program">Program &amp; Pembiasaan</a></li>
+          <li><a href="#kegiatan">Kegiatan Madrasah</a></li>
+          <li><a href="#artikel">Artikel Guru</a></li>
+          <li><a href="#faq">FAQ Pendaftaran</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Kontak &amp; Alamat</h3>
+        <p>MI Ma'arif Gandrungmanis<br>
+        Desa Gandrungmanis, Kecamatan Gandrungmangu,<br>
+        Kabupaten Cilacap, Jawa Tengah</p>
+        <p style="margin-top:14px">Silakan datang langsung ke madrasah pada jam layanan untuk informasi pendaftaran dan keperluan administrasi.</p>
+      </div>
+    </div>
+    <div class="copy">© <span id="year">2026</span> MI Ma'arif Gandrungmanis. Semua hak dilindungi.</div>
+  </div>
+</footer>
+
+<script>
+// Mobile navigation
+var burger = document.getElementById('burger');
+var nav = document.getElementById('mainNav');
+burger.addEventListener('click', function () {
+  var open = nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  burger.setAttribute('aria-label', open ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+});
+nav.addEventListener('click', function (e) {
+  if (e.target.tagName === 'A') {
+    nav.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }
+});
+
+// Program filter
+var filterBtns = document.querySelectorAll('.filters button');
+var progCards = document.querySelectorAll('#programGrid .prog');
+filterBtns.forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    btn.setAttribute('aria-pressed', 'true');
+    var f = btn.getAttribute('data-filter');
+    progCards.forEach(function (card) {
+      card.hidden = !(f === 'semua' || card.getAttribute('data-cat') === f);
+    });
+  });
+});
+
+// Expandable cards (kegiatan & artikel)
+document.querySelectorAll('.card .link-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var card = btn.closest('.card');
+    var expanded = card.classList.toggle('expanded');
+    btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    btn.textContent = expanded ? 'Tutup' : (card.classList.contains('article') ? 'Baca Artikel' : 'Baca Selengkapnya');
+  });
+});
+
+// FAQ accordion (one open at a time)
+document.querySelectorAll('.faq-item').forEach(function (item) {
+  var q = item.querySelector('.faq-q');
+  q.addEventListener('click', function () {
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function (i) {
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+    });
+    if (!wasOpen) {
+      item.classList.add('open');
+      q.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
