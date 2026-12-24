@@ -1,0 +1,36 @@
+# Rahasia dan konfigurasi lokal — jangan pernah diunggah
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*.json
+*secret*
+*token*
+
+# Database dan backup
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+backup/
+backups/
+*.bak
+*.zip
+*.tar
+*.tar.gz
+
+# File sementara dan sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.log
+
+# Editor dan dependensi lokal
+.vscode/
+.idea/
+node_modules/
